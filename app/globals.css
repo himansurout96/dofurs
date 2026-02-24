@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', sans-serif;
+}
+
+.section-shell {
+  @apply mx-auto max-w-6xl px-6 py-20 md:px-10 md:py-28;
+}
+
+.separator {
+  @apply border-t border-black/10;
+}
