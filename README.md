@@ -86,3 +86,32 @@ To replace with real IDs:
 
 - Current background and section images use Unsplash-hosted stock photos intended as placeholders.
 - For production, replace URLs with your own optimized CDN assets for better control and long-term stability.
+
+## 8) Test locally (step-by-step)
+
+If you're starting fresh:
+
+```bash
+git clone https://github.com/himansurout96/dofurs.git
+cd dofurs
+git fetch --all --prune
+git checkout -b codex/build-production-ready-single-page-website --track origin/codex/build-production-ready-single-page-website
+cp .env.example .env.local
+npm install
+npm run dev
+```
+
+Then open `http://localhost:3000`.
+
+If `git checkout ...` says branch not found, list available branches and pick the latest one:
+
+```bash
+git branch -a
+```
+
+Useful local verification commands:
+
+```bash
+npm run lint
+npm run build
+```
