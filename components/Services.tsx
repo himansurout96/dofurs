@@ -52,14 +52,14 @@ export default function Services() {
           {services.map((service) => (
             <FadeInSection
               key={service.title}
-              className="overflow-hidden rounded-3xl border border-black/10 bg-white shadow-soft transition-transform duration-300 hover:-translate-y-1"
+              className="overflow-hidden rounded-3xl border border-brand-300/60 bg-brand-cream shadow-soft transition-transform duration-300 hover:-translate-y-1"
             >
               <div className="relative h-44 w-full overflow-hidden" aria-hidden>
                 <div
                   className="absolute inset-0 scale-[1.02] bg-cover"
                   style={{ backgroundImage: `url(${service.image})`, backgroundPosition: service.imagePosition }}
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-black/10 via-transparent to-white/20" />
+                <div className="absolute inset-0 bg-gradient-to-t from-brand-900/25 via-transparent to-brand-cream/40" />
               </div>
               <div className="p-6">
                 <span className="text-3xl" aria-hidden>

@@ -1,0 +1,15 @@
+<svg width="520" height="160" viewBox="0 0 520 160" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="520" height="160" rx="24" fill="transparent"/>
+  <g fill="#D9924B">
+    <path d="M36 34h36c22 0 40 18 40 40s-18 40-40 40H36V34zm28 20v40h8c11 0 20-9 20-20s-9-20-20-20h-8z"/>
+    <circle cx="150" cy="58" r="11"/>
+    <circle cx="176" cy="52" r="11"/>
+    <circle cx="202" cy="58" r="11"/>
+    <path d="M145 104c0-14 11-25 25-25 9 0 16 4 21 11l10 13h-56v1z"/>
+    <path d="M228 44h18v70h-18z"/>
+    <path d="M265 44h18v36c0 9 5 14 14 14s14-5 14-14V44h18v36c0 20-12 35-32 35s-32-15-32-35V44z"/>
+    <path d="M347 44h18v11c4-8 11-12 20-12 4 0 7 0 10 1v17c-3-1-6-1-10-1-12 0-20 7-20 21v33h-18V44z"/>
+    <path d="M404 95c7 5 15 8 24 8 6 0 10-2 10-6 0-3-2-5-8-6l-12-3c-12-3-20-10-20-22 0-14 11-24 29-24 11 0 20 3 28 9l-9 13c-6-4-12-6-19-6-6 0-10 2-10 6s3 5 9 6l11 3c13 3 21 10 21 22 0 15-12 24-30 24-12 0-24-4-33-11l9-13z"/>
+  </g>
+  <text x="132" y="145" fill="#D9924B" font-family="Inter, Arial, sans-serif" font-size="28" font-weight="500">Where Pets Come First</text>
+</svg>

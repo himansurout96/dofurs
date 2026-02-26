@@ -14,14 +14,14 @@ export default function HowItWorks() {
             backgroundPosition: 'center 40%',
           }}
         />
-        <div className="absolute inset-0 bg-white/82" />
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_18%,rgba(255,255,255,0.22),rgba(255,255,255,0.92)_62%)]" />
+        <div className="absolute inset-0 bg-brand-cream/80" />
+        <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_18%,rgba(255,246,232,0.3),rgba(247,236,220,0.96)_62%)]" />
       </div>
       <div className="section-shell relative space-y-12">
         <h2 className="text-4xl font-semibold tracking-tight md:text-5xl">How It Works</h2>
         <div className="grid gap-5 md:grid-cols-3">
           {steps.map((step, index) => (
-            <FadeInSection key={step} className="rounded-3xl border border-black/10 bg-white/92 p-6 shadow-soft backdrop-blur-sm">
+            <FadeInSection key={step} className="rounded-3xl border border-brand-300/70 bg-brand-cream/90 p-6 shadow-soft backdrop-blur-sm">
               <p className="text-sm font-medium uppercase tracking-[0.18em] text-slate">Step {index + 1}</p>
               <h3 className="mt-4 text-2xl font-semibold">{step}</h3>
             </FadeInSection>

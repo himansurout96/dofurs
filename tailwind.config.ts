@@ -5,11 +5,18 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        ink: '#111111',
-        slate: '#5a5a5a',
+        ink: '#3D2A1A',
+        slate: '#6E5440',
+        brand: {
+          cream: '#FFF8EE',
+          300: '#E2BE93',
+          600: '#C9843E',
+          700: '#9E5A13',
+          900: '#5A320C',
+        },
       },
       boxShadow: {
-        soft: '0 18px 45px -24px rgba(17, 17, 17, 0.28)',
+        soft: '0 18px 45px -24px rgba(90, 50, 12, 0.38)',
       },
       keyframes: {
         fadeUp: {

@@ -8,6 +8,7 @@ html {
 
 body {
   font-family: -apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Inter', 'Segoe UI', sans-serif;
+  background: linear-gradient(180deg, #fffaf3 0%, #f5e6d3 100%);
 }
 
 .section-shell {
@@ -15,5 +16,5 @@ body {
 }
 
 .separator {
-  @apply border-t border-black/10;
+  @apply border-t border-brand-300/60;
 }
